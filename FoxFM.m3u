@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:0,FoxFm1
+https://foxfm.xyz/4K-1/mpegts
+#EXTINF:0,FoxFm2
+https://foxfm.xyz/4K-2/mpegts
+#EXTINF:0,FoxFm3
+https://foxfm.xyz/4K-3/mpegts
+#EXTINF:0,FoxFm4
+https://foxfm.xyz/4K-4/mpegts
